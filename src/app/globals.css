@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+:root {
+  --bg-primary: #FAF6EF;
+  --bg-secondary: #F1E8DB;
+  --maroon-primary: #681F36;
+  --maroon-deep: #431323;
+  --burgundy-accent: #8D3A53;
+  --gold-champagne: #C5A36A;
+  --gold-soft: #E2D1AE;
+  --text-primary: #30232A;
+  --text-secondary: #82747A;
+  --surface: #FFFCF8;
+  --border-warm: #E8DCCE;
+}
+
+@layer base {
+  body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+  }
+
+  h1, h2, h3, .font-serif-display {
+    font-family: var(--font-serif), Georgia, serif;
+  }
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-warm);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--gold-champagne);
+}
+
+/* Print styles for reports & quotations */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+}
